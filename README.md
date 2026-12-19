@@ -14,6 +14,7 @@ The author site for J.D. Blackrose. It's plain HTML and CSS, built by one small 
 - Covers: `assets/covers/` (the file name matches `cover` in `books.json`)
 - About, media kit and other page text: `build.mjs`
 - Colors and layout: `assets/site.css`
+- Quick look, button states and cover reveals: `assets/site.js`
 
 ## Put it online
 

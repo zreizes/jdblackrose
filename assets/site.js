@@ -78,6 +78,43 @@
     form.querySelector('[role=status]').textContent = 'MailerLite opened in a new tab. Look there to see if your signup went through.';
   }));
 
+  // Reader quotes drift sideways and loop. Hover, touch or keyboard focus holds them still.
+  document.querySelectorAll('.ticker').forEach(box => {
+    const row = box.querySelector('.ticker-row');
+    const list = row.firstElementChild;
+    const btn = box.querySelector('[data-ticker]');
+    if (calm) return;
+    const copy = list.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    row.append(copy);
+    btn.hidden = false;
+    let held = false, paused = false, visible = false, last = 0, x = 0, timer;
+    const hold = () => { clearTimeout(timer); held = true; };
+    const release = wait => { clearTimeout(timer); timer = setTimeout(() => { held = false; x = row.scrollLeft; }, wait); };
+    const step = now => {
+      const dt = Math.min(now - last, 50);
+      last = now;
+      if (!held && !paused) {
+        x = (x + dt * .045) % list.offsetWidth;
+        row.scrollLeft = x;
+      }
+      if (visible) requestAnimationFrame(step);
+    };
+    new IntersectionObserver(([e]) => {
+      const was = visible;
+      visible = e.isIntersecting;
+      if (visible && !was) { last = performance.now(); requestAnimationFrame(step); }
+    }).observe(box);
+    row.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hold(); });
+    row.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') release(0); });
+    row.addEventListener('touchstart', hold, { passive: true });
+    row.addEventListener('touchend', () => release(2500), { passive: true });
+    row.addEventListener('touchcancel', () => release(2500), { passive: true });
+    row.addEventListener('focus', () => { if (row.matches(':focus-visible')) hold(); });
+    row.addEventListener('blur', () => release(0));
+    btn.addEventListener('click', () => { paused = !paused; x = row.scrollLeft; btn.textContent = paused ? 'Play' : 'Pause'; });
+  });
+
   // Quick look: the cover you press grows into the book's details.
   const dialog = document.getElementById('look');
   if (!dialog || !dialog.showModal) return;

@@ -10,6 +10,7 @@ The author site for J.D. Blackrose. It's plain HTML and CSS, built by one small 
 ## Change something
 
 - Books, descriptions and store links: `content/books.json` (the first series is the one featured on the home page)
+- Reader quotes and the audio price on the home page: `reviews`, `rating` and `price` in `content/books.json`. Only use real quotes.
 - Tagline, social links and blog posts: `content/site.json`
 - Covers: `assets/covers/` (the file name matches `cover` in `books.json`)
 - About, media kit and other page text: `build.mjs`

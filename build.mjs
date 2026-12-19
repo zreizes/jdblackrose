@@ -29,6 +29,12 @@ const lookParts = () => `${series.flatMap(s => s.books.map(b => `<template id="l
 const check = '<svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.7 4.7L19 7.5"/></svg>';
 const copyButton = id => `<button type="button" class="quiet copy" data-copy="${id}" hidden><span class="icons"><svg class="copy-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11"/><path d="M15 9V4H4v11h5"/></svg>${check}</span><span class="label" aria-live="polite">Copy this bio</span></button>`;
 
+// Reader quotes that drift sideways. Without JavaScript the row scrolls by hand.
+const ticker = s => `<section class="ticker" aria-label="What readers and listeners say about ${esc(s.name)}">
+<div class="ticker-row" tabindex="0"><ul>${s.reviews.map(([q, who]) => `<li><blockquote>“${esc(q)}”</blockquote><p>${esc(who)}</p></li>`).join('')}</ul></div>
+<div class="wrap ticker-foot"><p>${esc(s.rating)}</p><button type="button" class="quiet" data-ticker hidden>Pause</button></div>
+</section>`;
+
 function page(file, title, description, body, { active = '', ld = null, index = true, image = 'assets/img/share.jpg', looks = false } = {}) {
   const url = `${site.url}/${file === 'index.html' ? '' : file}`;
   if (index) pages.push(url);
@@ -90,10 +96,17 @@ page('index.html', `J.D. Blackrose: ${site.tagline.toLowerCase()}`, site.descrip
 </div>
 <div class="hero-cover">${look(lead, leadBook, cover(leadBook, 'lift', false))}</div>
 </section>
-<section class="band"><div class="wrap two feature">
-<div><h2>${esc(lead.name)}</h2><p>Waylon would rather be left alone to do makeup. Instead he gets a rescue mission in the jungle, the Miss Mango Pageant, and a Disney vacation with a body in the hotel pool.</p><p><a class="more" href="${lead.slug}.html">About the series</a></p></div>
-<div><h2>Four stories, on the page or on audio</h2><ul class="contents">${leadBook.contents.map(c => `<li>${esc(c)}</li>`).join('')}</ul><p>The audio comes from Soundbooth Theater, the studio behind the Dungeon Crawler Carl audiobooks.</p><p><a class="more" href="${lead.audio.all}">Get all four on audio</a></p></div>
+<section class="offer"><div class="wrap">
+<div><h2>Hear the first story free. Buy the rest when you’re hooked.</h2>
+<p>Waylon would rather be left alone to do makeup. Instead he gets a rescue mission in the jungle, the Miss Mango Pageant, and a Disney vacation with a body in the hotel pool.</p></div>
+<div class="offer-buy">
+<a class="btn" href="${lead.audio.free}">Listen free now</a>
+<a class="btn" href="${lead.audio.all}">Buy all four on audio, ${lead.audio.price}</a>
+<a class="btn outline" href="${leadBook.buy[0][1]}">Buy the book on ${esc(leadBook.buy[0][0])}</a>
+<p>The audio is by Soundbooth Theater, the studio behind the Dungeon Crawler Carl audiobooks. <a href="${lead.slug}.html">More about the series</a></p>
+</div>
 </div></section>
+${ticker(lead)}
 <section class="wrap pad">
 <h2><a href="summoners-mark.html">The Summoner’s Mark</a></h2>
 <p class="sub">Becs Greenblatt is a bird-watcher who summons demons. Seven books, all out now, starting with Demon Kissed.</p>

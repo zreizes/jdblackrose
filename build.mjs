@@ -97,13 +97,14 @@ page('index.html', `J.D. Blackrose: ${site.tagline.toLowerCase()}`, site.descrip
 <div class="hero-cover">${look(lead, leadBook, cover(leadBook, 'lift', false))}</div>
 </section>
 <section class="offer"><div class="wrap">
-<div><h2>Hear the first story free. Buy the rest when you’re hooked.</h2>
-<p>Waylon would rather be left alone to do makeup. Instead he gets a rescue mission in the jungle, the Miss Mango Pageant, and a Disney vacation with a body in the hotel pool.</p></div>
+<div><h2>Waylon is missing a body part. So are the murder victims.</h2>
+<p>The police captain has a theory: who else in Hollywood needs the spare parts? So now Waylon has to catch the real killer, keep his most famous client safe, and replace the piece that fell off in the shower.</p>
+<p class="tease">Which piece? You’ll find out in the very first line.</p></div>
 <div class="offer-buy">
-<a class="btn" href="${lead.audio.free}">Listen free now</a>
+<a class="btn" href="${lead.audio.free}">Listen free and find out</a>
 <a class="btn" href="${lead.audio.all}">Buy all four on audio, ${lead.audio.price}</a>
 <a class="btn outline" href="${leadBook.buy[0][1]}">Buy the book on ${esc(leadBook.buy[0][0])}</a>
-<p>The audio is by Soundbooth Theater, the studio behind the Dungeon Crawler Carl audiobooks. <a href="${lead.slug}.html">More about the series</a></p>
+<p>${esc(lead.audio.deal)} It’s all performed by Soundbooth Theater, the studio behind the Dungeon Crawler Carl audiobooks.</p>
 </div>
 </div></section>
 ${ticker(lead)}

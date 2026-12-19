@@ -59,6 +59,7 @@ h2+.sub{margin-top:8px}
 .offer>.wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:40px 88px;align-items:center;padding-top:72px;padding-bottom:72px}
 .offer h2{font-size:clamp(36px,4.6vw,58px);line-height:1.06;margin-bottom:22px}
 .offer p{font-size:20px;max-width:32em}
+.offer .tease{font:400 clamp(24px,2.5vw,30px)/1.25 var(--display);margin-top:24px;text-wrap:balance}
 .offer-buy{display:grid;gap:14px}
 .offer .btn{min-height:64px;font-size:21px;background:var(--night);border:2px solid var(--night);color:#fff}
 .offer .btn.outline{background:transparent;color:var(--night)}

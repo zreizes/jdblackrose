@@ -1,0 +1,282 @@
+[
+  {
+    "slug": "zombie-cosmetologist",
+    "name": "Zombie Cosmetologist",
+    "short": "A zombie makeup artist solves mysteries in Hollywood. Four stories in one book, also on audio.",
+    "intro": "Waylon Jenkins is a Hollywood makeup artist and a zombie. He rooms with the ghost of Betsy Ross, does the faces of famous people, and keeps getting pulled into murder investigations.",
+    "publisher": "Falstaff Books",
+    "opening": "I couldn’t find my penis.",
+    "quotes": [
+      [
+        "Waylon Jenkins is not your typical detective.",
+        "Casey Daniels, author of Don of the Dead"
+      ]
+    ],
+    "books": [
+      {
+        "id": "a-wrinkle-and-crime",
+        "cover": "wrinkle",
+        "title": "A Wrinkle and Crime",
+        "place": "All four stories in one book",
+        "text": "Corpses are turning up with limbs missing, and the police captain thinks he knows which zombie to blame. Waylon would rather be left alone to do makeup. Instead he gets a rescue mission in the jungle, the Miss Mango Pageant, and a Disney vacation with a body in the hotel pool.",
+        "contents": [
+          "Pluck & Cover",
+          "Hide & Chic",
+          "Cut & Dyed",
+          "Pose & Cons"
+        ],
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/gp/product/B09XQ66HNZ/"
+          ]
+        ]
+      }
+    ],
+    "audio": {
+      "text": "All four stories are full audio productions from Soundbooth Theater, the studio behind the Dungeon Crawler Carl audiobooks. The first one, Pluck & Cover, is free to listen to.",
+      "free": "https://soundbooth.app/zombie-cosmetologist-a-wrinkle-and-crime/pluck-and-cover",
+      "all": "https://soundbooth.app/zombie-cosmetologist-a-wrinkle-and-crime"
+    }
+  },
+  {
+    "slug": "summoners-mark",
+    "name": "The Summoner’s Mark",
+    "short": "A bird-watcher from Ohio summons demons, then has to deal with them. Seven books, complete.",
+    "intro": "Becs Greenblatt is a Jewish bird-watcher with a mark on her wrist that lets her call up demons and fae and bargain with them. She lives in Smokey Point, Ohio, where that causes more trouble than you’d think. The series is finished, so you can read it straight through.",
+    "publisher": "Slippery Words Books",
+    "quotes": [
+      [
+        "This book is GOOD!",
+        "Faith Hunter, New York Times bestselling author of the Jane Yellowrock series"
+      ],
+      [
+        "Compulsively readable and highly recommended!",
+        "David B. Coe, author of Radiants and the Thieftaker Chronicles"
+      ]
+    ],
+    "books": [
+      {
+        "id": "demon-kissed",
+        "cover": "demon",
+        "title": "Demon Kissed",
+        "place": "Book one. Start here.",
+        "text": "Becs used to bargain with demons for a living. One deal went so wrong it nearly killed her, so now she tends bar. Then a black sedan starts following her, and whoever’s inside has stopped trying to hide.",
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0G7KC72V7"
+          ],
+          [
+            "Barnes & Noble",
+            "https://www.barnesandnoble.com/w/demon-kissed-jd-blackrose/1140356784?ean=9798330385744"
+          ],
+          [
+            "Bookshop.org",
+            "https://bookshop.org/p/books/demon-kissed-j-d-blackrose/9096e0d65cfb68d1"
+          ]
+        ]
+      },
+      {
+        "id": "fae-crossed",
+        "cover": "fae",
+        "title": "Fae Crossed",
+        "place": "Book two",
+        "text": "Faerie and Hell are both taking an interest in Becs. Asher, the one she’d like to take an interest, has vanished. And she still has to show up for her shifts at the bar.",
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0G7KX3DR7"
+          ],
+          [
+            "Barnes & Noble",
+            "https://www.barnesandnoble.com/w/fae-crossed-j-d-blackrose/1141092673"
+          ],
+          [
+            "Kobo",
+            "https://www.kobo.com/us/en/ebook/fae-crossed-3"
+          ],
+          [
+            "Bookshop.org",
+            "https://bookshop.org/p/books/fae-crossed-j-d-blackrose/9c4abd31d2e614e5"
+          ]
+        ]
+      },
+      {
+        "id": "hell-bound",
+        "cover": "hell",
+        "title": "Hell Bound",
+        "place": "Book three",
+        "text": "A demon has taken Becs’s father to Hell. To get him back she needs a list of magical objects, a mobster with his own business down there, and an angel who’s gone missing.",
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0G87FW89S"
+          ],
+          [
+            "Barnes & Noble",
+            "https://www.barnesandnoble.com/w/hell-bound-j-d-blackrose/1141387120"
+          ],
+          [
+            "Kobo",
+            "https://www.kobo.com/us/en/ebook/hell-bound-24"
+          ],
+          [
+            "Bookshop.org",
+            "https://bookshop.org/p/books/hell-bound-j-d-blackrose/7afe25845f48e2a1"
+          ]
+        ]
+      },
+      {
+        "id": "samhains-bargain",
+        "cover": "samhain",
+        "title": "Samhain’s Bargain",
+        "place": "Book four, a Halloween novella",
+        "text": "Lucifer is riding to Earth with Samhain, the Lord of All Hallows’ Eve. He has a grudge against Becs, and another one against Gregory, the mobster who helped her.",
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0G882SRY2"
+          ],
+          [
+            "Barnes & Noble",
+            "https://www.barnesandnoble.com/w/samhains-bargain-j-d-blackrose/1142333132"
+          ]
+        ]
+      },
+      {
+        "id": "wish-magic",
+        "cover": "wish",
+        "title": "Wish Magic",
+        "place": "Book five",
+        "text": "Gregory lets a djinn out of a crystal, and everyone in Smokey Point with a bit of magic pays for it. Becs would like the djinn put back, please.",
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0G961P1Z6"
+          ],
+          [
+            "Barnes & Noble",
+            "https://www.barnesandnoble.com/w/wish-magic-j-d-blackrose/1143681694"
+          ],
+          [
+            "Kobo",
+            "https://www.kobo.com/us/en/ebook/wish-magic-1"
+          ],
+          [
+            "Bookshop.org",
+            "https://bookshop.org/p/books/wish-magic-the-summoner-s-mark-5-jd-blackrose/b4cf03f9fa6f6d57"
+          ]
+        ]
+      },
+      {
+        "id": "pinky-promise",
+        "cover": "pinky",
+        "title": "Pinky Promise",
+        "place": "Book six",
+        "text": "Becs’s fairy friend Pinky lost his magic helping her. She promised to get it back for him, even if she has to face Queen Titania to do it.",
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0G8746QW4"
+          ],
+          [
+            "Barnes & Noble",
+            "https://www.barnesandnoble.com/w/pinky-promise-j-d-blackrose/1145557376"
+          ],
+          [
+            "Kobo",
+            "https://www.kobo.com/us/en/ebook/pinky-promise-9"
+          ],
+          [
+            "Bookshop.org",
+            "https://bookshop.org/p/books/pinky-promise-the-summoner-s-mark-6-jd-blackrose/223c9f89c9e0a7fb"
+          ]
+        ]
+      },
+      {
+        "id": "angel-flash",
+        "cover": "angel",
+        "title": "Angel Flash",
+        "place": "Book seven, the finale",
+        "text": "Asher made a deal with the Devil, and now he works for him. Becs has found one small loophole, and she plans to use it.",
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0GMY4KVDP"
+          ],
+          [
+            "Barnes & Noble",
+            "https://www.barnesandnoble.com/w/angel-flash-jd-blackrose/1149451196"
+          ],
+          [
+            "Bookshop.org",
+            "https://bookshop.org/p/books/angel-flash-j-d-blackrose/1431e06c661204c6"
+          ],
+          [
+            "Apple Books",
+            "https://books.apple.com/us/book/angel-flash/id6759071360"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "monster-hunter-mom",
+    "name": "Monster Hunter Mom",
+    "short": "Jess Friedman hunts monsters and still has to bring the kindergarten snacks.",
+    "intro": "Jess Friedman hunts monsters, and she’s also somebody’s mom. The monsters don’t check her calendar first.",
+    "publisher": "Falstaff Books",
+    "quotes": [],
+    "books": [
+      {
+        "id": "the-devils-been-busy",
+        "cover": "devils",
+        "title": "The Devil’s Been Busy",
+        "place": "The first four stories in one book",
+        "text": "It starts with a phoenix and a were-gorilla loose in town, on the day Jess is supposed to bring snacks to her daughter’s kindergarten class. The other parents are watching.",
+        "contents": [
+          "Tweety & the Monkey Man",
+          "Runaway",
+          "Handle with Care",
+          "End of the Line"
+        ],
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B07JZVBDY9"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "soul-wars",
+    "name": "The Soul Wars",
+    "short": "A Valkyrie and an Old World vampire try to stop a war, and fall for each other.",
+    "intro": "Some vampires have souls and some don’t, and the two sides are about to go to war. A Valkyrie and an Old World vampire team up to stop it. Falling for each other wasn’t in the plan.",
+    "publisher": "Falstaff Books",
+    "quotes": [],
+    "books": [
+      {
+        "id": "the-soul-wars-collection",
+        "cover": "soulwars",
+        "title": "The Soul Wars",
+        "place": "The complete series in one book",
+        "text": "All four novellas together, with old family grudges, a lot of fighting and a romance that neither of them has time for.",
+        "contents": [
+          "Souls Collide",
+          "Souls Fall",
+          "Souls Rise",
+          "Souls Unite"
+        ],
+        "buy": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B077Z6XW8W"
+          ]
+        ]
+      }
+    ]
+  }
+]

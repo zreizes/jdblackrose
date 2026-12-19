@@ -1,0 +1,22 @@
+{
+  "url": "https://jdblackrose.com",
+  "launched": false,
+  "tagline": "Zombies, demons and other bad days",
+  "description": "J.D. Blackrose writes funny urban fantasy about a zombie makeup artist, a demon summoner, a monster-hunting mom and a Valkyrie.",
+  "mailerlite": "https://app.mailerlite.com/webforms/submit/k7g4v3",
+  "blog": "https://slipperywords.com/",
+  "social": [
+    ["Facebook", "https://www.facebook.com/JDBlackrose"],
+    ["Instagram", "https://www.instagram.com/jdblackrose/"],
+    ["YouTube", "https://www.youtube.com/@slipperywords6978"],
+    ["BookBub", "https://www.bookbub.com/profile/j-d-blackrose"]
+  ],
+  "posts": [
+    ["Multiverse and Martha Wells", "October 27, 2026", "https://slipperywords.com/multiverse-and-martha-wells/", "J.D. interviews Martha Wells at Multiverse in Atlanta."],
+    ["Horror novella coming along", "September 28, 2026", "https://slipperywords.com/my-new-horror-novella-is-coming-along-im-excited-to-share-this-ghost-story-with-you/", "An update on the ghost story she’s writing now."],
+    ["DragonCon recap", "September 13, 2026", "https://slipperywords.com/dragoncon-recap/", "How DragonCon went, with thanks to the people who run it."],
+    ["My summer so far", "July 29, 2026", "https://slipperywords.com/my-summer-so-far-has-been-nuts/", "A very full summer, starting at ConCarolinas."],
+    ["Interview with Ursula Vernon, also known as T. Kingfisher", "April 22, 2026", "https://slipperywords.com/interview-with-ursula-vernon-t-kingfisher/", "A conversation with a writer J.D. greatly admires."],
+    ["Coastal Magic Con and the release of Angel Flash", "February 25, 2026", "https://slipperywords.com/coastal-magic-con-the-release-of-angel-flash/", "A report from Daytona Beach, and the last Summoner’s Mark book."]
+  ]
+}

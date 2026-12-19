@@ -85,14 +85,14 @@ page('index.html', `J.D. Blackrose: ${site.tagline.toLowerCase()}`, site.descrip
 <section class="hero wrap">
 <div class="hero-text">
 <h1>${esc(site.tagline)}</h1>
-<p class="lead">Waylon Jenkins is a Hollywood makeup artist who happens to be a zombie. His first story opens with the line “${esc(lead.opening)}”</p>
+<p class="lead">Waylon Jenkins is a Hollywood makeup artist who happens to be a zombie. So when corpses start turning up with limbs missing, the police captain thinks he knows who is to blame.</p>
 ${quote(lead.quotes[0])}
 <div class="actions"><a class="btn" href="${lead.audio.free}">Hear the first story free</a><a class="more" href="${leadBook.buy[0][1]}">Get the book</a></div>
 </div>
 <div class="hero-cover">${look(lead, leadBook, cover(leadBook, 'lift', false))}</div>
 </section>
 <section class="band"><div class="wrap two feature">
-<div><h2>${esc(lead.name)}</h2><p>${esc(leadBook.text)}</p><p><a class="more" href="${lead.slug}.html">About the series</a></p></div>
+<div><h2>${esc(lead.name)}</h2><p>Waylon would rather be left alone to do makeup. Instead he gets a rescue mission in the jungle, the Miss Mango Pageant, and a Disney vacation with a body in the hotel pool.</p><p><a class="more" href="${lead.slug}.html">About the series</a></p></div>
 <div><h2>Four stories, on the page or on audio</h2><ul class="contents">${leadBook.contents.map(c => `<li>${esc(c)}</li>`).join('')}</ul><p>The audio comes from Soundbooth Theater, the studio behind the Dungeon Crawler Carl audiobooks.</p><p><a class="more" href="${lead.audio.all}">Get all four on audio</a></p></div>
 </div></section>
 <section class="wrap pad">
